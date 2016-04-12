@@ -5,7 +5,7 @@ Welcome to the Sola-Ciel.github.io wiki!（訳：ようこそｒｙ）
 
 (・ω・ )(-д- )(゜Д゜ )(・∀・ )
 
-H28 4/12：GitHubページのインデックス作成。
-    同上：Wiki作成。
+H28 4/12：GitHubページのインデックス作成。<br>
+同上：Wiki作成。
 </body>
 </html>
