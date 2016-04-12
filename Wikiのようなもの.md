@@ -2,7 +2,7 @@
 <meta http-equiv="Content-Type" content="text/html; charset=shift_jis" />
 <head><title>wikiのようなもの</title></head>
 <body style="font-family:'メイリオ',Meiryo;">
-<h1>Welcome to the Sola-Ciel.github.io wiki!（訳：ようこそｒｙ）</h1>
+Welcome to the Sola-Ciel.github.io wiki!（訳：ようこそｒｙ）
 
 (・ω・ )(-д- )(゜Д゜ )(・∀・ )
 
